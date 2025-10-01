@@ -1,0 +1,61 @@
+*{
+    border: 1px solid gray;
+}
+
+
+body{
+    display: grid;
+    grid-template-columns: 1fr 2fr 1fr;
+    grid-template-rows: 100px 300ps 50px;
+    gap: 10px;
+    grid-template-areas: 
+    "h   h   h"
+    "ar   ar   a"
+    "ar   ar   a"  
+    "f    f    f"
+    ;
+}
+
+header{
+    grid-area: h;
+    background-color: antiquewhite;
+}
+
+nav{
+ 
+    background-color: bisque;
+}
+
+article{
+    grid-area: ar;
+    background-color: blanchedalmond;
+}
+
+section{
+  
+    background-color: coral;
+}
+
+aside{
+    grid-area: a;
+    background-color: cadetblue;
+}
+
+footer{
+    grid-area: f;
+    background-color: aquamarine;
+}
+
+
+@media screen and (max-width:500px) {
+    body{
+        grid-template-columns: 1fr;
+        grid-template-areas: 
+        "h"
+        "ar"
+        "a"
+        "f"
+        ;
+    }
+    
+}

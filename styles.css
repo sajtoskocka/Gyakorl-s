@@ -1,0 +1,56 @@
+*{
+    border: 1px solid gray;
+}
+
+
+body{
+    display: grid;
+    grid-template-columns: 1fr 2fr 1fr;
+    grid-template-rows: 100px 300ps 50px;
+    gap: 10px;
+    grid-template-areas: 
+    "h   h   h"
+    "n   m   a"
+    "f   f   f"  
+    ;
+}
+
+header{
+    grid-area: h;
+    background-color: antiquewhite;
+}
+
+nav{
+    grid-area: n;
+    background-color: bisque;
+}
+
+main{
+    grid-area: m;
+    background-color: blanchedalmond;
+}
+
+aside{
+    grid-area: a;
+    background-color: cadetblue;
+}
+
+footer{
+    grid-area: f;
+    background-color: aquamarine;
+}
+
+
+@media screen and (max-width:500px) {
+    body{
+        grid-template-columns: 1fr;
+        grid-template-areas: 
+        "h"
+        "n"
+        "m"
+        "a"
+        "f"
+        ;
+    }
+    
+}
